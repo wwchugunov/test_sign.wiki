@@ -1,4 +1,5 @@
 Инструкция формирования sign
+(
 require "openssl"
 require "base64"
 require "json"
@@ -49,3 +50,4 @@ params = {
 
 json_params = sign(params).to_json.gsub('/', '\/')
 puts json_params
+)
