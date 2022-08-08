@@ -45,10 +45,11 @@
 
 
 
-       Полученный ответ с сформированым ключем
+        Полученный ответ с сформированым ключем
 
       
- {"type":"getSession","callback":"https://api1262/4358","merchant":"000000020000001","tranid":"5","ordertype":"3","description":"description","amount":"477","currency":"980","clientParams":{"cardHolderName":"Mr.Cardholder","billAddrCity":"Kyiv","billAddrCountry":"804","billAddrLine3":"","billAddrLine2":"","billAddrLine1":"test","billAddrPostCode":"03201","billAddrState":"18","billMobilePhone":"380501112233","billEmail":"test@gmail.com"},"sign":"Fa5TL4yIS6pqGMNru9jnYS3+KoM="}
+ 
+         {"type":"getSession","callback":"https://api1262/4358","merchant":"000000020000001","tranid":"5","ordertype":"3","description":"description","amount":"477","currency":"980","clientParams":{"cardHolderName":"Mr.Cardholder","billAddrCity":"Kyiv","billAddrCountry":"804","billAddrLine3":"","billAddrLine2":"","billAddrLine1":"test","billAddrPostCode":"03201","billAddrState":"18","billMobilePhone":"380501112233","billEmail":"test@gmail.com"},"sign":"Fa5TL4yIS6pqGMNru9jnYS3+KoM="}
 
       
  
