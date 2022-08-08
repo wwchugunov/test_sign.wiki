@@ -1,5 +1,0 @@
-Инструкция формирования sign
-
-require "openssl"
-require "base64"
-require "json"
