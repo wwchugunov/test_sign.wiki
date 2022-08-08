@@ -1,1 +1,1 @@
-Welcome to the test_sign wiki!
+Инструкция формирования sign
